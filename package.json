@@ -1,0 +1,64 @@
+{
+  "name": "circlecam",
+  "version": "1.0.0",
+  "description": "A lightweight transparent always-on-top webcam overlay for Windows.",
+  "main": "main.js",
+  "private": false,
+  "author": "Alireza Asarian",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis portable",
+    "dist:installer": "electron-builder --win nsis",
+    "dist:portable": "electron-builder --win portable",
+    "postdist": "node scripts/copy-portable-cleanup.js",
+    "postdist:portable": "node scripts/copy-portable-cleanup.js"
+  },
+  "devDependencies": {
+    "electron": "^39.8.10",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.circlecam.desktop",
+    "productName": "CircleCam",
+    "asar": true,
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer.js",
+      "index.html",
+      "style.css",
+      "package.json",
+      "!README.md",
+      "!LICENSE",
+      "!.gitignore"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "artifactName": "CircleCam-${version}-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "CircleCam",
+      "deleteAppDataOnUninstall": false,
+      "include": "installer.nsh"
+    },
+    "portable": {
+      "artifactName": "CircleCam-${version}-Portable.${ext}"
+    },
+    "artifactName": "CircleCam-${version}-${arch}.${ext}"
+  },
+  "allowScripts": {
+    "electron@39.8.10": true,
+    "electron-winstaller@5.4.0": true
+  }
+}

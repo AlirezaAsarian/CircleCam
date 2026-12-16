@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'none';">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CircleCam</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="camera-frame" id="cameraFrame">
+    <video id="camera" autoplay playsinline muted></video>
+    <div class="empty-state" id="emptyState">
+      <div class="camera-icon">◉</div>
+      <div>در حال آماده‌سازی دوربین…</div>
+    </div>
+    <section class="toolbar" id="toolbar" aria-label="کنترل‌های دوربین">
+      <select id="cameraSelect" title="انتخاب دوربین" aria-label="انتخاب دوربین">
+        <option value="">در حال شناسایی دوربین‌ها…</option>
+      </select>
+      <button id="refreshButton" title="تازه‌سازی فهرست دوربین‌ها">↻</button>
+      <button id="pauseButton" title="توقف تصویر">Ⅱ</button>
+      <button id="hideButton" title="کوچک کردن پنجره به نوار وظیفه">−</button>
+      <button id="quitButton" title="بستن برنامه">×</button>
+    </section>
+    <div class="status" id="status">CircleCam</div>
+    <div class="resize-grip grip-n" data-edge="n" title="برای تغییر اندازه بکشید"></div>
+    <div class="resize-grip grip-s" data-edge="s" title="برای تغییر اندازه بکشید"></div>
+    <div class="resize-grip grip-e" data-edge="e" title="برای تغییر اندازه بکشید"></div>
+    <div class="resize-grip grip-w" data-edge="w" title="برای تغییر اندازه بکشید"></div>
+    <div class="resize-grip grip-ne" data-edge="ne" title="برای تغییر اندازه بکشید"></div>
+    <div class="resize-grip grip-nw" data-edge="nw" title="برای تغییر اندازه بکشید"></div>
+    <div class="resize-grip grip-se" data-edge="se" title="برای تغییر اندازه بکشید"></div>
+    <div class="resize-grip grip-sw" data-edge="sw" title="برای تغییر اندازه بکشید"></div>
+  </main>
+  <script src="renderer.js"></script>
+</body>
+</html>

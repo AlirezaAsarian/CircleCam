@@ -10,7 +10,7 @@ CircleCam is designed for screen recording, streaming, and presentations. It dis
 - Always-on-top window.
 - Select and refresh available video devices.
 - Pause the camera preview.
--Move and resize the overlay; hold Ctrl while resizing to maintain a perfect circular shape, or resize normally to create an elliptical shape.
+- Move and resize the overlay; hold Ctrl while resizing to maintain a perfect circular shape, or resize normally to create an elliptical shape.
 - Remember the selected camera and window bounds.
 - Portable mode stores its data beside the portable executable.
 

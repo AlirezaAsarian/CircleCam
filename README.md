@@ -10,7 +10,7 @@ CircleCam is designed for screen recording, streaming, and presentations. It dis
 - Always-on-top window.
 - Select and refresh available video devices.
 - Pause the camera preview.
-- Move and resize the overlay; hold **Ctrl** while resizing to keep a square frame.
+-Move and resize the overlay; hold Ctrl while resizing to maintain a perfect circular shape, or resize normally to create an elliptical shape.
 - Remember the selected camera and window bounds.
 - Portable mode stores its data beside the portable executable.
 
@@ -21,7 +21,6 @@ Download the Windows installer or portable executable from the **Releases** page
 - `CircleCam-1.0.0-x64.exe` — Windows installer.
 - `CircleCam-1.0.0-Portable.exe` — portable version.
 - `CircleCam-Cleanup-Portable.bat` — optional helper to remove the portable `data` folder.
-- `SHA256SUMS.txt` — SHA-256 checksums for release files.
 
 The application bundles Electron. End users do not need to install Node.js.
 
